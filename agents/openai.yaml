@@ -1,0 +1,4 @@
+interface:
+  display_name: "动画番剧镜头表演 Skill 设计器"
+  short_description: "分析同类参考视频并提炼运镜、表演和节奏规则，生成专项动画镜头 Skill"
+  default_prompt: "使用 $create-animation-shot-performance-skill，分析我提供的同类型参考视频，并为这种动画镜头创建一个新的专项 Skill。"
